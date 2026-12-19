@@ -1,51 +1,54 @@
 # OrbitShot
 
-一键生成 3D 模型旋转展示视频和封面图。
+Generate rotating showcase videos and cover images for 3D models with one click.
 
-## 功能
+## Features
 
-- 自动计算模型大小、居中和取景
-- 自动生成背景、三点布光和旋转相机
-- 支持三种画面比例：9:16（竖屏）、1:1（方形）、16:9（横屏）
-- 输出 MP4 视频 + PNG 封面图
-- 完成后自动恢复原场景状态
-- 支持中英文界面
+- 🎬 **One-Click Generation** - Select a model, click the button, and the entire workflow completes automatically: lighting, camera setup, rendering, and output
+- 📐 **Multiple Aspect Ratios** - Supports 9:16 portrait, 1:1 square, 16:9 landscape for TikTok, Instagram, YouTube and more
+- 💡 **Professional Lighting** - Built-in Studio, Dramatic, and Soft three-point lighting presets
+- 🔄 **Auto Restore** - Automatically restores the original scene state after rendering
+- 🌍 **Bilingual Support** - Automatically switches between Chinese and English based on Blender interface language
+- ⚡ **Efficient Output** - Generates both MP4 video and PNG cover image in one go
 
-## 安装
+## Installation
 
-1. 下载 `OrbitShot.zip`
-2. Blender → 编辑 → 首选项 → 插件 → 安装
-3. 选择 zip 文件并安装
-4. 勾选启用 OrbitShot
+1. Download `OrbitShot.zip`
+2. Blender → Edit → Preferences → Add-ons → Install
+3. Select the zip file and install
+4. Enable OrbitShot
 
-## 使用方法
+## Usage
 
-1. 在 3D 视图中选中模型
-2. 打开右侧边栏的 OrbitShot 面板
-3. 调整参数（可选）：
-   - **画面比例**：竖屏/方形/横屏
-   - **光照**：影棚/戏剧/柔和
-   - **背景颜色**：纯色背景
-   - **焦距**：相机焦距
-   - **时长**：视频帧数
-   - **旋转圈数**：模型旋转的整圈数
-   - **输出目录**：文件保存位置
-4. 点击「生成视频」
+1. Select a model in the 3D viewport
+2. Open the OrbitShot panel in the right sidebar (press N)
+3. Adjust parameters (optional):
+   - **Aspect Ratio**: Portrait 9:16 / Square 1:1 / Landscape 16:9
+   - **Lighting**: Studio / Dramatic / Soft
+   - **Background Color**: Solid color background
+   - **Lens**: Camera focal length (24-200mm)
+   - **Duration**: Video length in frames (30-300)
+   - **Rotations**: Number of full 360° rotations
+   - **Output Directory**: File save location
+4. Click "Generate Video"
 
-## 输出文件
+## Output Files
 
-- `orbit_shot_cover.png` - 封面图
-- `orbit_shot.mp4` - 旋转视频
+- `orbit_shot_cover.png` - Cover image
+- `orbit_shot.mp4` - Rotating showcase video
 
-## 系统要求
+## Requirements
 
-- Blender 4.2.0 或更高版本
+- Blender 4.2.0 or higher
+- Supports Eevee / Cycles rendering
+- Windows / macOS / Linux
 
-## 许可证
+## License
 
 GPLv3 or later
 
-## 支持
+## Support
 
-- 问题反馈：https://github.com/iiangs/orbitshot/issues
-- 官网：https://orbitshot.plugins.iiang.cn
+- Issues: https://github.com/iiangs/orbitshot/issues
+- Website: https://orbitshot.plugins.iiang.cn
+- Email: help@iiang.cn
