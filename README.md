@@ -1,15 +1,15 @@
-# OrbitShot
+# Orbit Shot
 
 Generate rotating showcase videos and cover images for 3D models with one click.
 
 ## Features
 
-- 🎬 **One-Click Generation** - Select a model, click the button, and the entire workflow completes automatically: lighting, camera setup, rendering, and output
-- 📐 **Multiple Aspect Ratios** - Supports 9:16 portrait, 1:1 square, 16:9 landscape for TikTok, Instagram, YouTube and more
-- 💡 **Professional Lighting** - Built-in Studio, Dramatic, and Soft three-point lighting presets
-- 🔄 **Auto Restore** - Automatically restores the original scene state after rendering
-- 🌍 **Bilingual Support** - Automatically switches between Chinese and English based on Blender interface language
-- ⚡ **Efficient Output** - Generates both MP4 video and PNG cover image in one go
+-  **One-Click Generation** - Select a model, click the button, and the entire workflow completes automatically: lighting, camera setup, rendering, and output
+-  **Multiple Aspect Ratios** - Supports 9:16 portrait, 1:1 square, 16:9 landscape for TikTok, Instagram, YouTube and more
+-  **Professional Lighting** - Built-in Studio, Dramatic, and Soft three-point lighting presets
+-  **Auto Restore** - Automatically restores the original scene state after rendering
+-  **Bilingual Support** - Automatically switches between Chinese and English based on Blender interface language
+-  **Efficient Output** - Generates both MP4 video and PNG cover image in one go
 
 ## Installation
 
