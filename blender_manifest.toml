@@ -1,0 +1,19 @@
+# Orbit Shot
+# Copyright (C) 2019 李盆儿. GPLv3 or later
+# GitHub: https://github.com/iiangs/orbitshot
+# Contact: help@iiang.cn
+
+schema_version = "1.1.0"
+
+id = "orbit_shot"
+version = "1.1.0"
+name = "Orbit Shot"
+tagline = "One-click rotating model showcase generator"
+maintainer = "李盆儿 <help@iiang.cn>"
+type = "add-on"
+blender_version_min = "4.2.0"
+website = "https://orbitshot.plugins.iiang.cn"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Save rendered showcase videos and cover images to the user-chosen output folder"
